@@ -1,0 +1,17 @@
+# Fichiers VPN et secrets
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+
+# Données locales
+data/
+logs/
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
